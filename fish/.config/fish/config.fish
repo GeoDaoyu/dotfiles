@@ -25,8 +25,8 @@ set -gx NVM_DIR "$HOME/.nvm"
 # ============================================
 # pnpm
 set -gx PNPM_HOME "$HOME/Library/pnpm"
-if not contains -- $PNPM_HOME $PATH
-    set -gx PATH $PNPM_HOME $PATH
+if not contains -- "$PNPM_HOME/bin" $PATH
+    set -gx PATH "$PNPM_HOME/bin" $PATH
 end
 # pnpm end
 
