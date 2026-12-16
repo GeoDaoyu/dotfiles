@@ -49,7 +49,7 @@ end
 # 8. SillyTavern
 # ============================================
 function st
-    cd /Users/geodaoyu/Documents/GitHub/SillyTavern-Launcher/SillyTavern; and ./start.sh
+    cd "$HOME/Documents/GitHub/SillyTavern-Launcher/SillyTavern"; and ./start.sh
 end
 
 # ============================================
