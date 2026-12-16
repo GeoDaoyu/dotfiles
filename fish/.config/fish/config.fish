@@ -51,3 +51,10 @@ end
 function st
     cd /Users/geodaoyu/Documents/GitHub/SillyTavern-Launcher/SillyTavern; and ./start.sh
 end
+
+# ============================================
+# 9. Neovim (Mason)
+# ============================================
+if not contains -- "$HOME/.local/share/nvim/mason/bin" $PATH
+    set -gx PATH "$HOME/.local/share/nvim/mason/bin" $PATH
+end
